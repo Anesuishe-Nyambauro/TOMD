@@ -1,0 +1,8 @@
+node_modules/
+.next/
+output/
+test-output/
+*.pyc
+__pycache__/
+.vercel/
+.vercel
